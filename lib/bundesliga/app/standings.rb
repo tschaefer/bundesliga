@@ -37,7 +37,7 @@ module Bundesliga
             team.draw,
             team.lost,
             team.points,
-            team.goal_diff
+            team.goal_diff.positive? ? "+#{team.goal_diff}" : team.goal_diff
           ]
         end
         header = [

@@ -20,7 +20,7 @@ def reload!(print: true)
     Dir.glob("#{ROOT}/#{dir}/**/*.rb").each { |f| silent { load(f) } }
   end
 
-  true
+  nil
 end
 
 desc 'Start a console session with Bundesliga loaded'
